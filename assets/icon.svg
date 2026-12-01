@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Storyboard Create</title>
+  <!-- The three panels are exact ratios that lock together: 80x45 is 16:9, 27x48 is 9:16, 48x48 is 1:1.
+       One character moves closer across them: wide shot, medium shot, close-up. -->
+  <defs>
+    <clipPath id="wide"><rect x="28" y="19" width="72" height="37"/></clipPath>
+    <clipPath id="tall"><rect x="28" y="69" width="19" height="40"/></clipPath>
+    <clipPath id="square"><rect x="60" y="69" width="40" height="40"/></clipPath>
+  </defs>
+
+  <rect width="128" height="128" fill="#62C4EA"/>
+
+  <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4">
+    <rect x="26" y="17" width="76" height="41"/>
+    <rect x="26" y="67" width="23" height="44"/>
+    <rect x="58" y="67" width="44" height="44"/>
+  </g>
+
+  <g fill="#62C4EA">
+    <g clip-path="url(#wide)">
+      <rect x="28" y="50" width="72" height="6"/>
+      <rect x="73.5" y="31" width="5" height="4"/>
+      <rect x="71" y="34.5" width="10" height="2"/>
+      <circle cx="76" cy="38.5" r="3"/>
+      <path d="M72 50v-5a4 4 0 0 1 8 0v5z"/>
+    </g>
+    <g clip-path="url(#tall)">
+      <rect x="33" y="75" width="9" height="6"/>
+      <rect x="30" y="80" width="15" height="2.5"/>
+      <circle cx="37.5" cy="85" r="5"/>
+      <path d="M30 109V99a7.5 7.5 0 0 1 15 0v10z"/>
+    </g>
+    <g clip-path="url(#square)">
+      <rect x="71" y="66" width="28" height="14"/>
+      <rect x="62" y="79" width="46" height="4.5"/>
+      <circle cx="85" cy="92" r="14"/>
+      <ellipse cx="85" cy="120" rx="24" ry="13"/>
+    </g>
+  </g>
+
+  <circle cx="79" cy="91" r="2" fill="#1A1A1A"/>
+</svg>

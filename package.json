@@ -1,0 +1,16 @@
+{
+  "name": "storyboard-create",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Figma plugin that lays out storyboard pages in 16:9, 9:16 and 1:1.",
+  "scripts": {
+    "build": "esbuild src/code.ts --bundle --target=es2017 --outfile=dist/code.js",
+    "watch": "npm run build -- --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.142.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
